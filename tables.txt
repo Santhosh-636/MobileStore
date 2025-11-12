@@ -1,0 +1,28 @@
+
+
+create table adminlogin(type varchar(50),u varchar(100),p varchar(100));
+
+create table signup(emailid varchar(100),pwd varchar(100),fullname varchar(100),
+gender varchar(100),dob varchar(100),addr varchar(100),ph varchar(100));
+
+create table pay (receiptid varchar(100),rdate varchar(100),fullname varchar(100),
+shippaddr varchar(100),landmark varchar(100),cno varchar(100),doe varchar(100),
+amt varchar(100),email varchar(50));
+
+create table cdmaster(cno varchar(25),doe varchar(100));
+insert into cdmaster values ('1111-2222-3333-4444','11-25-2015');
+insert into cdmaster values ('2222-1111-3333-4444','12-19-2015');
+create table product(pid varchar(10),pname varchar(10),pcategory varchar(10),pic varchar(100));
+
+create table carttemp(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),pcategory varchar(50));
+create table tabs(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),stock varchar(50),prodname varchar(50));
+
+create table basicphones(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),stock varchar(50),prodname varchar(50));
+
+create table samrtphones(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),stock varchar(50),prodname varchar(50));
+
+create table hiendphones(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),stock varchar(50),prodname varchar(50),pcategory varchar(50));
+
+create table smartwatch(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),stock varchar(50),prodname varchar(50));
+
+create table vedio(pid varchar(50),pdesc varchar(50),rate varchar(50),pic varchar(50),stock varchar(50),prodname varchar(50));
